@@ -1,0 +1,9 @@
+kit/
+kit.tar.gz
+kit.headers
+output/
+transcripts.tar.gz
+__pycache__/
+RESULTS.md
+grade-*.json
+grade-*.err
